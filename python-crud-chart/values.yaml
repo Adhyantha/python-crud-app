@@ -1,0 +1,23 @@
+replicaCount: 1
+
+image:
+  repository: pythoncrudapp
+  tag: v1
+
+service:
+  type: NodePort
+  port: 5000
+  nodePort: 30009
+
+serviceAccount:
+  create: false
+
+ingress:
+  enabled: false
+
+httpRoute:
+  enabled: false
+  create: false
+
+autoscaling:
+  enabled: false
